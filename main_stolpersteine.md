@@ -1027,7 +1027,6 @@ Konkretisieren Sie Ihr individuelles Forschungsprojekt und halten Sie Ihre Über
 | Mögliche Auswertungs- und Visualisierungsformen | |
 | Offene Fragen und Schwierigkeiten | |
 
-
 ### Kategorie Geschlecht
 
 In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Kategorie "Geschlecht" gearbeitet.
@@ -1038,7 +1037,10 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 - Hands-on: Auswertung der Ergebnisse in Tabellenkalulationssoftware
 - Hands-on: Darstellung der Ergebnisse in uMap
 
+## Sitzung 7
 
+<!-- align="right" -->
+2026-12-03
 
 ### Konzept der Intersektionalität
 
@@ -1060,12 +1062,12 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 | "Rasse" und ethnische Herkunft des Partners		| 
 | politischer Hintergrund		| 
 | Sexuelle Identität		| 
-| Lebensalter		| 
 | Behinderung		| 
 | Religion und Weltanschauung	| 
 | Geschlecht		|
 
 ### Auswertung der Verfolgungsgründe mit Hilfe von KI
+
 | Verfolgungsgrund | Anzahl |
 |---|---:|
 | Antisemitische Verfolgung | 240 |
