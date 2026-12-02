@@ -1054,7 +1054,7 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 
 ### Mögliche Diskriminierungskategorien für die 
 
-| Diskriminierungskategorie | 
+| Diskriminierungskategorie |  Stolpersteinbegriff |
 |---|---|
 | "Rasse" und ethnische Herkunft | |
 | "Rasse" und ethnische Herkunft des Partners		| |
