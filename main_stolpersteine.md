@@ -1049,3 +1049,17 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 | Mögliche Auswertungs- und Visualisierungsformen | |
 | Offene Fragen und Schwierigkeiten | |
 
+## Sitzung 6
+
+<!-- align="right" -->
+2026-12-03
+
+### Konzept der Intersektionalität
+
+* "Intersektionalität“ (von englisch Intersection = Straßenkreuzung) ist ein Konzept, das maßgeblich von Kimberlé Crenshaw (Race/Class/Gender) entwickelt wurde.
+* Es beschreibt, wie verschiedene soziale Kategorien wie z.B. Geschlecht, Ethnizität, soziale Herkunft oder sexuelle Orientierung nicht nur additiv wirken, sondern in ihrem Zusammenspiel neue, spezifische Formen von Diskriminierung und Privilegien erzeugen.
+* Das Konzept hilft, die komplexen Wechselwirkungen historischer und gesellschaftlicher Machtstrukturen zu verstehen.
+
+![Intersektionalität](img/intersektionalitaet.png)
+
+
