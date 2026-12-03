@@ -1049,8 +1049,50 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 | Mögliche Auswertungs- und Visualisierungsformen | |
 | Offene Fragen und Schwierigkeiten | |
 
-## Sitzung 6
+## Sitzung 7
 
 <!-- align="right" -->
 2026-12-03
+
+### Konzept der Intersektionalität
+
+* "Intersektionalität“ (von englisch Intersection = Straßenkreuzung) ist ein Konzept, das maßgeblich von Kimberlé Crenshaw (Race/Class/Gender) entwickelt wurde.
+* Es beschreibt, wie verschiedene soziale Kategorien wie z.B. Geschlecht, Ethnizität, soziale Herkunft oder sexuelle Orientierung nicht nur additiv wirken, sondern in ihrem Zusammenspiel neue, spezifische Formen von Diskriminierung und Privilegien erzeugen.
+* Das Konzept hilft, die komplexen Wechselwirkungen historischer und gesellschaftlicher Machtstrukturen zu verstehen.
+
+![Intersektionalität](imgages/intersektionalitaet.png)
+
+### Diversity Dimensionen
+
+![Intersektionalität](imgages/Diversitätsdimensionen.jpg)
+
+### Mögliche Verfolgungsgründe 
+
+| Diskriminierungskategorie |  
+|---|---|
+| "Rasse" und ethnische Herkunft | 
+| "Rasse" und ethnische Herkunft des Partners		| 
+| politischer Hintergrund		| 
+| Sexuelle Identität		| 
+| Behinderung		| 
+| Religion und Weltanschauung	| 
+| Geschlecht		|
+
+### Auswertung der Verfolgungsgründe mit Hilfe von KI
+
+| Verfolgungsgrund | Anzahl |
+|---|---:|
+| Antisemitische Verfolgung | 240 |
+| Politische Verfolgung und Widerstand | 17 |
+| Desertion / „Wehrkraftzersetzung“ | 5 |
+| Religiöse Verfolgung (Zeugen Jehovas) | 4 |
+| NS-„Euthanasie“ / eugenische Verfolgung | 3 |
+| Verfolgung aufgrund von Homosexualität | 2 |
+| Verfolgung als „asozial“ | 2 |
+| Verfolgung als „Berufsverbrecher“ | 1 |
+| Indirekte Betroffenheit | 1 |
+| Nicht ermittelbar (Biografie fehlt) | 3 |
+| **Anzahl der erfassten Personen** | **270** |
+
+*Vorläufige Auswertung der biografischen Texte zu den Kieler Stolpersteinen. Mehrfachzuordnungen sind möglich.*
 
