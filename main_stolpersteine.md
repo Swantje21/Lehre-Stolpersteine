@@ -1080,6 +1080,52 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 
 ### Auswertung der Verfolgungsgründe mit Hilfe von KI
 
+## Aufgabenstellung
+
+Werte sämtliche bereitgestellten PDF-Biografien zu den 270 Personen aus, an die durch Stolpersteine in Kiel erinnert wird. 
+Ziel ist die personenbezogene Klassifikation der nationalsozialistischen Verfolgungsgründe auf Grundlage der biografischen Informationen.
+
+## Quellenbasis
+
+- Bereitgestellte PDF-Dateien mit den Einzel- und Familienbiografien
+- Personenübersicht: https://kiel-wiki.de/Stolpersteine
+
+## Kategorien der Verfolgungsgründe
+
+Verwende folgende Kategorien:
+
+- Antisemitische Verfolgung
+- Antiziganistische Verfolgung
+- Politische Verfolgung und Widerstand
+- Religiöse Verfolgung
+- NS-„Euthanasie“ und eugenisch begründete Verfolgung
+- Verfolgung aufgrund von Homosexualität
+- Verfolgung aufgrund der Zuschreibung als „asozial“
+- Verfolgung aufgrund der Zuschreibung als „Berufsverbrecher“
+- Militärjustizielle Verfolgung (Desertion, „Wehrkraftzersetzung“)
+- Sonstige Verfolgungsgründe
+- Nicht eindeutig ermittelbar
+
+
+## Ausgabeformat
+
+### 1. Personenbezogener Datensatz
+
+Erstelle eine UTF-8-kodierte CSV-Datei mit Semikolon als Trennzeichen und folgenden drei Spalten:
+
+Vorname;Nachname;Verfolgungsgrund
+
+Für jede Person ist genau eine Zeile anzulegen. Mehrere belegte Verfolgungsgründe werden innerhalb des Feldes „Verfolgungsgrund“ durch ein Komma getrennt.
+
+
+## Durchführung
+
+Führe die Auswertung tatsächlich anhand der bereitgestellten Originalbiografien durch. Eine bloße Beschreibung des geplanten Vorgehens ist nicht ausreichend.
+
+Überprüfe vor der abschließenden Ausgabe die Vollständigkeit und Konsistenz des Datensatzes.
+
+Kennzeichne etwaige technische Hindernisse oder nicht auswertbare Quellen ausdrücklich. Stelle nicht untersuchte Biografien keinesfalls als ausgewertet dar.
+
 | Verfolgungsgrund | Anzahl |
 |---|---:|
 | Antisemitische Verfolgung | 240 |
