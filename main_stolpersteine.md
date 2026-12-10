@@ -1080,17 +1080,17 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 
 ### Auswertung der Verfolgungsgründe mit Hilfe von KI
 
-## Aufgabenstellung
+### Aufgabenstellung
 
 Werte sämtliche bereitgestellten PDF-Biografien zu den 270 Personen aus, an die durch Stolpersteine in Kiel erinnert wird. 
 Ziel ist die personenbezogene Klassifikation der nationalsozialistischen Verfolgungsgründe auf Grundlage der biografischen Informationen.
 
-## Quellenbasis
+### Quellenbasis
 
 - Bereitgestellte PDF-Dateien mit den Einzel- und Familienbiografien
 - Personenübersicht: https://kiel-wiki.de/Stolpersteine
 
-## Kategorien der Verfolgungsgründe
+### Kategorien der Verfolgungsgründe
 
 Verwende folgende Kategorien:
 
@@ -1107,7 +1107,7 @@ Verwende folgende Kategorien:
 - Nicht eindeutig ermittelbar
 
 
-## Ausgabeformat
+### Ausgabeformat
 
 ### 1. Personenbezogener Datensatz
 
@@ -1118,7 +1118,7 @@ Vorname;Nachname;Verfolgungsgrund
 Für jede Person ist genau eine Zeile anzulegen. Mehrere belegte Verfolgungsgründe werden innerhalb des Feldes „Verfolgungsgrund“ durch ein Komma getrennt.
 
 
-## Durchführung
+### Durchführung
 
 Führe die Auswertung tatsächlich anhand der bereitgestellten Originalbiografien durch. Eine bloße Beschreibung des geplanten Vorgehens ist nicht ausreichend.
 
