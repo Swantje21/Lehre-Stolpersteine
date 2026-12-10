@@ -1096,3 +1096,7 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 
 *Vorläufige Auswertung der biografischen Texte zu den Kieler Stolpersteinen. Mehrfachzuordnungen sind möglich.*
 
+## Sitzung 8
+
+<!-- align="right" -->
+2026-12-10
