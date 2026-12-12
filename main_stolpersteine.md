@@ -1146,3 +1146,11 @@ Kennzeichne etwaige technische Hindernisse oder nicht auswertbare Quellen ausdr�
 
 <!-- align="right" -->
 2026-12-10
+
+## Aufgabe: Überprüfung der KI-generierten Verfolgungsgründe
+
+- Lesen Sie die zehn Ihnen zugewiesenen Stolperstein-Biografien.
+- Überprüfen Sie anhand der biografischen Informationen, ob die durch KI ermittelten Verfolgungsgründe zutreffend sind.
+- Entscheiden Sie, ob Sie die bestehende Zuordnung beibehalten, korrigieren oder um weitere Verfolgungsgründe ergänzen würden.
+- Dokumentieren Sie Ihre Ergebnisse!
+  
