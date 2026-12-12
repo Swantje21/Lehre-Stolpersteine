@@ -1153,4 +1153,5 @@ Kennzeichne etwaige technische Hindernisse oder nicht auswertbare Quellen ausdr�
 - Überprüfen Sie anhand der biografischen Informationen, ob die durch KI ermittelten Verfolgungsgründe zutreffend sind.
 - Entscheiden Sie, ob Sie die bestehende Zuordnung beibehalten, korrigieren oder um weitere Verfolgungsgründe ergänzen würden.
 - Dokumentieren Sie Ihre Ergebnisse!
-  
+
+Die Liste mit den Ihnen zugewiesenen Biografien finden Sie im OLAT-Ordner.
