@@ -965,6 +965,20 @@ Habt ihr neue Variablen/Informationen ergänzt oder zusätzliche Datensätze ver
 
 > Recherchieren Sie bitte die drei neu verlegten Stolpersteine in Kiel und ergänzen Sie Ihren Datensatz.
 
+
+
+
+
+### Aufgabe zur nächsten Woche
+
+> Formulieren Sie eine erste Forschungsfrage für Ihr individuelles Projekt auf Grundlage des Kieler Stolperstein-Datensatzes.
+> Überlegen Sie, durch welche eigenständig recherchierten historischen Informationen Sie den bestehenden Datensatz anreichern müssten, um Ihre Forschungsfrage untersuchen zu können.
+
+> Und denken Sie daran: Dokumentieren, dokumentieren, dokumentieren...!
+> Ab jetzt müssen wir notieren, was wir mit dem Originaldatensatz gemacht haben, damit alle Bearbeitungsschritte transparent bleiben. Nutzen Sie die vorbereiteten Tabellen und ergänzen Sie die nächsten Arbeitsschritte.
+
+> Recherchieren Sie bitte die drei neu verlegten Stolpersteine in Kiel und ergänzen Sie Ihren Datensatz.
+
 ## Sitzung 6
 
 <!-- align="right" -->
@@ -1011,11 +1025,19 @@ Nicht jede historische Information ist für jede Forschungsfrage gleichermaßen 
 **Welche dieser Informationen lassen sich systematisch recherchieren und erfassen?**
 
 
-### Vom Forschungsinteresse zum eigenen Projekt
+### Kategorie Geschlecht
 
-**Individuelle Bearbeitungszeit (25 Minuten)**
+In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Kategorie "Geschlecht" gearbeitet.
 
-Konkretisieren Sie Ihr individuelles Forschungsprojekt und halten Sie Ihre Überlegungen in der folgenden Tabelle fest.
+- Mit welchen Methoden wurde das Geschlecht bestimmt?
+- Vergleich der Ergebnisse
+
+- Hands-on: Auswertung der Ergebnisse in Tabellenkalulationssoftware
+- Hands-on: Darstellung der Ergebnisse in uMap
+
+### Aufgabe zur nächsten Woche
+
+> Bitte konkretisieren Sie zur kommenden Sitzung Ihr individuelles Forschungsprojekt und halten Sie Ihre Überlegungen in der folgenden Tabelle fest.
 
 | Aspekt | Eigenes Projekt |
 |---|---|
@@ -1026,16 +1048,6 @@ Konkretisieren Sie Ihr individuelles Forschungsprojekt und halten Sie Ihre Über
 | Mögliche Quellen und Rechercheorte | |
 | Mögliche Auswertungs- und Visualisierungsformen | |
 | Offene Fragen und Schwierigkeiten | |
-
-### Kategorie Geschlecht
-
-In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Kategorie "Geschlecht" gearbeitet.
-
-- Mit welchen Methoden wurde das Geschlecht bestimmt?
-- Vergleich der Ergebnisse
-
-- Hands-on: Auswertung der Ergebnisse in Tabellenkalulationssoftware
-- Hands-on: Darstellung der Ergebnisse in uMap
 
 ## Sitzung 7
 
@@ -1048,11 +1060,11 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 * Es beschreibt, wie verschiedene soziale Kategorien wie z.B. Geschlecht, Ethnizität, soziale Herkunft oder sexuelle Orientierung nicht nur additiv wirken, sondern in ihrem Zusammenspiel neue, spezifische Formen von Diskriminierung und Privilegien erzeugen.
 * Das Konzept hilft, die komplexen Wechselwirkungen historischer und gesellschaftlicher Machtstrukturen zu verstehen.
 
-![Intersektionalität](imgages/intersektionalitaet.png)
+![Intersektionalität](images/intersektionalitaet.png)
 
 ### Diversity Dimensionen
 
-![Intersektionalität](imgages/Diversitätsdimensionen.jpg)
+![Intersektionalität](images/Diversitätsdimensionen.jpg)
 
 ### Mögliche Verfolgungsgründe 
 
@@ -1084,3 +1096,7 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 
 *Vorläufige Auswertung der biografischen Texte zu den Kieler Stolpersteinen. Mehrfachzuordnungen sind möglich.*
 
+## Sitzung 8
+
+<!-- align="right" -->
+2026-12-10
