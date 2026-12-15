@@ -1162,7 +1162,7 @@ Orientieren Sie sich bei der Ausarbeitung an den folgenden Punkten:
 ---
 
 3. **Formalia**
-- Umfang 5-6 Seiten (+/-1 Seite) Fließtext + ggfls. Visualisierungen als Anhang
+- Umfang 6-7 Seiten (+/-1 Seite) Fließtext + ggfls. Visualisierungen als Anhang
 - Dokumentenkopf mit allen relevanten Informationen (kein Deckblatt, Inhaltsverzeichnis)
 - Schriftgröße 12, Times New Roman
 - Seitenränder 2 cm an allen vier Seiten
