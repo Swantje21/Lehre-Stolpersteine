@@ -1060,7 +1060,7 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 * Es beschreibt, wie verschiedene soziale Kategorien wie z.B. Geschlecht, Ethnizität, soziale Herkunft oder sexuelle Orientierung nicht nur additiv wirken, sondern in ihrem Zusammenspiel neue, spezifische Formen von Diskriminierung und Privilegien erzeugen.
 * Das Konzept hilft, die komplexen Wechselwirkungen historischer und gesellschaftlicher Machtstrukturen zu verstehen.
 
-![Intersektionalität](images/intersektionalitaet.png)
+![Intersektionalität](images/intersektionalitaet.png) images/images/intersektionalitaet.png
 
 ### Diversity Dimensionen
 
@@ -1159,7 +1159,7 @@ Orientieren Sie sich bei der Ausarbeitung an den folgenden Punkten:
 ---
 
 3. **Formalia**
-- Umfang 5-6 Seiten (+/-1 Seite) Fließtext + ggfls. Visualisierungen als Anhang
+- Umfang 6-7 Seiten (+/-1 Seite) Fließtext + ggfls. Visualisierungen als Anhang
 - Dokumentenkopf mit allen relevanten Informationen (kein Deckblatt, Inhaltsverzeichnis)
 - Schriftgröße 12, Times New Roman
 - Seitenränder 2 cm an allen vier Seiten
@@ -1170,4 +1170,4 @@ Orientieren Sie sich bei der Ausarbeitung an den folgenden Punkten:
 ---
 
 Abgabe per E-Mail als PDF-Dokument, das der folgenden Benennungskonvention folgt: ```NameVorname_Projektitel_Seminarform.pdf``` bitte an beide Lehrenden (!)
-s.piotrowski@email.uni-kiel.de und b.petersen@rz.uni-kiel.de bis zum xx.xx.2027
+s.piotrowski@email.uni-kiel.de und b.petersen@rz.uni-kiel.de bis zum 31.03.2027
