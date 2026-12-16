@@ -1106,6 +1106,10 @@ In der letzten Sitzung wurde in Gruppen an der Ergänzung einer zusätzlichen Ka
 <!-- align="right" -->
 2026-12-17
 
+### Auswertung der Verfolgungsgründe
+
+Besprechung der Hausaufgabe: Close Reading ausgewählter Biographien
+
 ### Richtlinien für die schriftliche Stellungnahme
 
 Christian-Albrechts-Universität zu Kiel – Historisches Seminar – WiSe2026
@@ -1121,10 +1125,10 @@ Orientieren Sie sich bei der Ausarbeitung an den folgenden Punkten:
 
 1. **Aufgabenstellung**
 
-- Einleitung und Forschungsstand (1–2 Seiten):
+- Einleitung und Forschungsstand (1 Seiten):
 
   - Geben Sie eine kurze Einführung in die von Ihnen untersuchte Fragestellung und erläutern Sie, welches historische Erkenntnisinteresse Ihrer Untersuchung zugrunde liegt.
-  - Beziehen Sie dabei den aktuellen Forschungsstand zu Stolpersteinen in der Erinnerungskultur und relevante Forschungsliteratur mit ein.
+  - Beziehen Sie dabei den aktuellen Forschungsstand zur öffentlichen Erinnerungskultur (Stolpersteine) und relevante Forschungsliteratur zum Themenfeld Digital History (DH) mit ein.
 
 - Offene Daten als Grundlage historischer Analyse (ca. 0,5-1 Seite):
 
@@ -1132,23 +1136,16 @@ Orientieren Sie sich bei der Ausarbeitung an den folgenden Punkten:
   - Bewerten Sie den Datensatz "Stolpersteine Kiel" hinsichtlich seiner Offenheit (5-Sterne-Modell)
   - Bewerten Sie die Datenqualität und Nachnutzbarkeit des Datensatzes (Berücksichtigen Sie beispielsweise Herkunft, Vollständigkeit, Aktualität, Dokumentation, Lizenzierung und verfügbare Datenformate).
 
-- Datenbearbeitung, Analyse und Visualisierung (ca. 1–1,5 Seiten):
+- Datenbearbeitung, Analyse und Visualisierung (ca. 2-3 Seiten):
 
   - Beschreiben Sie nachvollziehbar, welche Bearbeitungsschritte Sie am Datensatz vorgenommen haben.
   - Erläutern Sie, welche Daten Sie gegebenenfalls verändert, ergänzt oder miteinander verknüpft haben und auf welcher Grundlage dies geschah.
   - Stellen Sie entstandene Visualisierungen vor. Begründen Sie Ihre Gestaltungsentscheidungen.
-  - Erläutern Sie, welche Muster, Verteilungen oder Zusammenhänge durch Ihre Analyse und Visualisierung sichtbar werden.
+  - Erläutern Sie, welche Muster, Verteilungen oder Zusammenhänge durch Ihre Analyse und Visualisierung sichtbar werden. Berücksichtigen Sie dabei insbesondere Transparenz, Nachvollziehbarkeit und den kritischen Umgang mit Daten.
   - Diskutieren Sie ggf. Misserfolge
-
-- Forschungsprozess und Reflexion (2–3 Seiten):
-
-  - Beschreiben Sie Ihren individuellen Forschungsprozess und diskutieren Sie Ihre Ergebnisse im Kontext wissenschaftlicher Standards.
-  - Welche Entscheidungen mussten Sie treffen? Welche Schwierigkeiten oder Einschränkungen sind bei der Arbeit mit den Daten und den verwendeten Werkzeugen aufgetreten?
-  - Ordnen Sie Ihre Vorgehensweise und Ergebnisse in den Kontext wissenschaftlicher Standards ein. Berücksichtigen Sie dabei insbesondere Transparenz, Nachvollziehbarkeit und den kritischen Umgang mit Daten.
 
 - Fazit und Ausblick (ca. 1 Seite):
 
-  - Fassen Sie zentrale Erkenntnisse zusammen und geben Sie einen kurzen Ausblick auf weiterführende Perspektiven.
   - Zeigen Sie auf, welche weiterführenden Forschungsfragen sich aus Ihrer Arbeit ergeben könnten.
   - Geben Sie einen kurzen Ausblick auf die Möglichkeiten und Grenzen offener Daten und digitaler Methoden für die Geschichtswissenschaften.
 
@@ -1172,5 +1169,5 @@ Orientieren Sie sich bei der Ausarbeitung an den folgenden Punkten:
 
 ---
 
-Abgabe per E-Mail als PDF-Dokument, das der folgenden Benennungskonvention folgt: ```NameVorname_Seminar050040``` bitte an beide Lehrenden (!)
+Abgabe per E-Mail als PDF-Dokument, das der folgenden Benennungskonvention folgt: ```NameVorname_Projektitel_Seminarform.pdf``` bitte an beide Lehrenden (!)
 s.piotrowski@email.uni-kiel.de und b.petersen@rz.uni-kiel.de bis zum xx.xx.2027
