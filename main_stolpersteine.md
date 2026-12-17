@@ -45,7 +45,7 @@ Das Seminar widmet sich der Recherche und Analyse historisch relevanter Datensä
 | 21.12.–03.01. | **UNTERRICHTSFREI** |
 | 07.01. | Projektarbeit in Gruppen (anwesend) |
 | 14.01. | Projektarbeit (individuell) |
-| 21.01. | Peer-Review Projektarbeit |
+| 21.01. | Peer-Review Projektarbeit (anwesend) |
 | 28.01. | Präsentation der Ergebnisse |
 | 04.02. | Präsentation der Ergebnisse und Evaluation des Seminars |
 
